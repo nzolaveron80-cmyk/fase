@@ -132,7 +132,6 @@ class Course(models.Model):
 
     promotion = models.ForeignKey(Promotion, on_delete=models.CASCADE, related_name="cours")
     semestre = models.CharField(max_length=20, choices=SEMESTRES, default="Semestre 1")
-    code = models.CharField("code du cours", max_length=20)
     titre = models.CharField(max_length=200)
     prof = models.CharField("enseignant", max_length=120, blank=True)
     horaire = models.CharField("horaire et salle", max_length=160, blank=True)
@@ -165,7 +164,10 @@ class BatExercice(models.Model):
     type = models.CharField(max_length=10, choices=TYPES, default="Exercice")
     titre = models.CharField(max_length=200)
     description = models.TextField(blank=True)
-    fichier = models.FileField(upload_to="bat/")
+    lien_drive = models.URLField(
+        "lien Google Drive", max_length=500,
+        help_text="Lien de partage Google Drive du document (accès « toute personne disposant du lien »).",
+    )
     date_ajout = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -215,7 +217,10 @@ class ArchiveItem(models.Model):
     date = models.DateField(default=timezone.localdate)
     description = models.TextField(blank=True)
     vignette = models.ImageField(upload_to="archives/", blank=True)
-    fichier = models.FileField(upload_to="archives/", blank=True)
+    lien_drive = models.URLField(
+        "lien Google Drive", max_length=500, blank=True,
+        help_text="Lien de partage Google Drive du document (accès « toute personne disposant du lien »).",
+    )
     actualite = models.OneToOneField(
         Actualite, on_delete=models.SET_NULL, null=True, blank=True, related_name="archive"
     )

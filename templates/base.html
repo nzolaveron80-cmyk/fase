@@ -40,7 +40,7 @@
             <li><a href="{% url 'accueil' %}" {% if request.resolver_match.url_name == 'accueil' %}aria-current="page"{% endif %}>Accueil</a></li>
             <li><a href="{% url 'cours' %}" {% if request.resolver_match.url_name == 'cours' %}aria-current="page"{% endif %}>Cours</a></li>
             <li><a href="{% url 'responsables' %}" {% if request.resolver_match.url_name == 'responsables' %}aria-current="page"{% endif %}>Responsables</a></li>
-            <li><a href="{% url 'bat_exercices' %}" {% if request.resolver_match.url_name == 'bat_exercices' %}aria-current="page"{% endif %}>BAT et exercices</a></li>
+            <li><a href="{% url 'bat_exercices' %}" {% if request.resolver_match.url_name == 'bat_exercices' %}aria-current="page"{% endif %}>Exercices</a></li>
             <li><a href="{% url 'archives' %}" {% if request.resolver_match.url_name == 'archives' %}aria-current="page"{% endif %}>Archives</a></li>
             <li><a href="{% url 'marketplace' %}" {% if request.resolver_match.url_name == 'marketplace' %}aria-current="page"{% endif %}>Marketplace</a></li>
             {% if user.is_staff %}<li><a href="{% url 'admin:index' %}">Administration</a></li>{% endif %}
@@ -77,7 +77,7 @@
           <h4>Accès rapide</h4>
           <ul>
             <li><a href="{% url 'cours' %}">Cours</a></li>
-            <li><a href="{% url 'bat_exercices' %}">BAT et exercices</a></li>
+            <li><a href="{% url 'bat_exercices' %}">Exercices</a></li>
             <li><a href="{% url 'archives' %}">Archives</a></li>
           </ul>
         </div>

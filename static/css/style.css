@@ -92,6 +92,9 @@ ul { margin: 0; padding: 0; }
 .btn-primary:hover { background: var(--primary-strong); transform: translateY(-1px); box-shadow: 0 12px 24px -12px var(--primary); }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
 .btn-ghost:hover { border-color: var(--border); color: var(--text); transform: translateY(-1px); }
+.btn-whatsapp { background: #25D366; color: #ffffff; border-color: #25D366; box-shadow: 0 8px 18px -10px #25D366; }
+.btn-whatsapp svg { width: 18px; height: 18px; transform: none; }
+.btn-whatsapp:hover { background: #1EBE5D; border-color: #1EBE5D; color: #ffffff; transform: translateY(-1px); box-shadow: 0 12px 24px -12px #25D366; }
 .btn:active { transform: translateY(0) scale(.98); }
 .btn-sm { padding: 7px 14px; font-size: .85rem; }
 button.btn { font: inherit; }

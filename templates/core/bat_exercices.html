@@ -1,11 +1,11 @@
 {% extends 'base.html' %}
-{% block title %}BAT et exercices{% endblock %}
+{% block title %}Exercices{% endblock %}
 {% block content %}
 <section class="block">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow inline">Épreuves et entraînement</span>
-      <h1>BAT et exercices</h1>
+      <h1>Exercices</h1>
       <p>Épreuves types, travaux pratiques et exercices corrigés, par promotion.</p>
     </div>
 
@@ -35,7 +35,7 @@
             </td>
             <td><span class="badge {% if it.type == 'BAT' %}accent{% else %}primary{% endif %}">{{ it.get_type_display|default:it.type }}</span></td>
             <td>{{ it.promotion.code }}</td>
-            <td><a class="link-doc" href="{{ it.fichier.url }}" download>
+            <td><a class="link-doc" href="{{ it.lien_drive }}" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
               Télécharger</a></td>
           </tr>

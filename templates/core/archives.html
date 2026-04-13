@@ -41,8 +41,8 @@
           {% for ph in it.photos.all %}<img src="{{ ph.image.url }}" alt="{{ ph.legende|default:it.titre }}" loading="lazy">{% endfor %}
         </div>
         {% endif %}
-        {% if it.fichier %}
-        <a class="link-doc" href="{{ it.fichier.url }}" download>
+        {% if it.lien_drive %}
+        <a class="link-doc" href="{{ it.lien_drive }}" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
           Télécharger le document</a>
         {% endif %}
