@@ -53,9 +53,9 @@ class CourseFileInline(admin.TabularInline):
 
 @admin.register(Course)
 class CourseAdmin(ModelAdmin):
-    list_display = ("code", "titre", "promotion", "semestre", "prof", "actif")
+    list_display = ("titre", "promotion", "semestre", "prof", "actif")
     list_filter = ("promotion", "semestre", "actif")
-    search_fields = ("code", "titre", "prof")
+    search_fields = ("titre", "prof")
     inlines = [CourseFileInline]
 
 

@@ -47,7 +47,7 @@ def cours(request):
     if semestre in SEMESTRES:
         qs = qs.filter(semestre=semestre)
     if q:
-        qs = qs.filter(Q(titre__icontains=q) | Q(code__icontains=q) | Q(prof__icontains=q))
+        qs = qs.filter(Q(titre__icontains=q) | Q(prof__icontains=q))
 
     return render(request, "core/cours.html", {
         "cours": qs,

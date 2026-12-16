@@ -141,10 +141,10 @@ class Course(models.Model):
     actif = models.BooleanField(default=True)
 
     class Meta:
-        ordering = ["promotion", "semestre", "code"]
+        ordering = ["promotion", "semestre", "titre"]
 
     def __str__(self):
-        return f"{self.code} · {self.titre} ({self.promotion})"
+        return f"{self.titre} ({self.promotion})"
 
 
 class CourseFile(models.Model):
