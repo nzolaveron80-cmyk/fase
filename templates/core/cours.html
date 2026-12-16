@@ -50,10 +50,10 @@
               <ul class="doc-list">
                 {% for f in c.fichiers.all %}
                   <li><a class="link-doc" href="{{ f.fichier.url }}" download>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+ 
                     {{ f.nom|default:f.fichier.name }}</a></li>
                 {% endfor %}
-                {% if c.lien_externe %}<li><a class="link-doc" href="{{ c.lien_externe }}" target="_blank" rel="noopener">Lien externe</a></li>{% endif %}
+                {% if c.lien_externe %}<li><a class="link-doc" href="{{ c.lien_externe }}" target="_blank" rel="noopener"> lire le document</a></li>{% endif %}
                 {% if not c.fichiers.all and not c.lien_externe %}<li class="muted small">Document à venir</li>{% endif %}
               </ul>
             </td>

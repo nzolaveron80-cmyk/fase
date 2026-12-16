@@ -36,8 +36,8 @@
             <td><span class="badge {% if it.type == 'BAT' %}accent{% else %}primary{% endif %}">{{ it.get_type_display|default:it.type }}</span></td>
             <td>{{ it.promotion.code }}</td>
             <td><a class="link-doc" href="{{ it.lien_drive }}" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-              Télécharger</a></td>
+ 
+              lire le document </a></td>
           </tr>
           {% empty %}
           <tr><td colspan="4"><div class="empty"><strong>Aucun document</strong>Aucun document pour ce filtre.</div></td></tr>
