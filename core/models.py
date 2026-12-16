@@ -96,11 +96,11 @@ class Delegue(models.Model):
 
 class Responsable(models.Model):
     CATEGORIES = [
-        ("autorites", "Autorités"),
+        ("autorites", "Université"),
         ("decanat", "Décanat"),
+        ("departements", "Département"),
         ("gouvernement", "Gouvernement facultaire"),
-        ("departements", "Départements"),
-        ("administration", "Administration"),
+        ("administration", "Représentation académique"),
     ]
 
     categorie = models.CharField(max_length=20, choices=CATEGORIES, default="decanat")
