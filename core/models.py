@@ -76,7 +76,7 @@ class Promotion(models.Model):
 
 
 class Delegue(models.Model):
-    ROLES = [("chef", "Chef de promotion"), ("adjoint", "Adjoint")]
+    ROLES = [("chef", "Chef de promotion"), ("adjoint", "Chef de promotion adjoint")]
 
     promotion = models.ForeignKey(Promotion, on_delete=models.CASCADE, related_name="delegues")
     role = models.CharField(max_length=10, choices=ROLES, default="chef")

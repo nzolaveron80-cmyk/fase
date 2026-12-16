@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 928dc723d4f77c60ff011949c48d506fd76b447f veron <nzolaveron80@gmail.com> 1794764044 +0100	commit (initial): Nouveau frontend FASE (design professionnel)
+928dc723d4f77c60ff011949c48d506fd76b447f 928dc723d4f77c60ff011949c48d506fd76b447f veron <nzolaveron80@gmail.com> 1794764044 +0100	Branch: renamed refs/heads/master to refs/heads/main
+928dc723d4f77c60ff011949c48d506fd76b447f b19df48256bddae6d4b0a632b79bf19e4ee1930e veron <nzolaveron80@gmail.com> 1794764219 +0100	commit (merge): Merge branch 'main' of https://github.com/nzolaveron80-cmyk/fase
+b19df48256bddae6d4b0a632b79bf19e4ee1930e 81b57ceb036c9e9d150839451500ea25d7127f6f veron <nzolaveron80@gmail.com> 1794765100 +0100	commit: Correction du menu mobile et responsivité
+81b57ceb036c9e9d150839451500ea25d7127f6f 19dac14430609f97f0a4d8426c45be5b8fd0e2eb veron <nzolaveron80@gmail.com> 1794767940 +0100	commit: css modifier
+19dac14430609f97f0a4d8426c45be5b8fd0e2eb dcfd5eb78a13a4280b13e044202f49c788d00f6a veron <nzolaveron80@gmail.com> 1794768268 +0100	commit: css modifier pour une 2iemme fois
